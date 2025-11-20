@@ -1,0 +1,27 @@
+{
+	"name": "limbus-egogift-frontend",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev -p 4000",
+		"build": "next build",
+		"start": "next start -p 4000",
+		"lint": "biome check ."
+	},
+	"dependencies": {
+		"clsx": "2.1.1",
+		"next": "14.2.33",
+		"react": "18.3.1",
+		"react-dom": "18.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "20.14.10",
+		"@types/react": "18.3.3",
+		"@types/react-dom": "18.3.0",
+		"autoprefixer": "10.4.20",
+		"@biomejs/biome": "1.8.3",
+		"postcss": "8.4.41",
+		"tailwindcss": "3.4.7",
+		"typescript": "5.5.4"
+	}
+}
