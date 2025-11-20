@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #5c1f99;
+  background-color: #fdf9ff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #fdf9ff;
+}
+
+a {
+  color: inherit;
+}
